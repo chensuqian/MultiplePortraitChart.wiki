@@ -1,0 +1,2 @@
+every x coordinate has multiple bar chart,every bar chart has multiple level bar chart,the result show for example picture
+![test result](https://github.com/chensuqian/MultiplePortraitChart/blob/master/images/test.png)
